@@ -1,6 +1,7 @@
 ---
 title: "Robot Policy Evaluation Harness in Sim, Built in <6 Hours"
 collection: projects
+published: false
 excerpt: #
 date: 2026-5-25
 venue: #
