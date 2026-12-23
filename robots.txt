@@ -1,5 +1,5 @@
 # robots.txt for https://ishaan-vohra.github.io
-# The site is a single-page profile (home) plus the blog and a terms page —
+# The site is a single-page profile (home) plus the blog —
 # all real content is open to crawlers. The academicpages template/demo pages
 # have been removed, so there is nothing left to disallow.
 User-agent: *
